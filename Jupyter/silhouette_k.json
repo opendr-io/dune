@@ -1,0 +1,29 @@
+{
+ "k": 153,
+ "score": 0.9857756320013564,
+ "parquet": "Z:\\SHARED\\cloudtrail.parquet",
+ "fields": [
+  "sourceIPAddress",
+  "eventSource",
+  "eventName",
+  "userAgent",
+  "userIdentity.arn",
+  "tactic1",
+  "tactic2"
+ ],
+ "distinct": false,
+ "pca_components": 2,
+ "k_range": [
+  2,
+  255
+ ],
+ "rows": 25675,
+ "sample_frac": 0.01,
+ "sample_rows": 5000,
+ "score_n": 5000,
+ "repeats": 1,
+ "per_sample_k": [
+  153
+ ],
+ "computed": "2026-12-14T12:55:43"
+}
