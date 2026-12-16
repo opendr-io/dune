@@ -1,0 +1,7 @@
+# Notebook outputs: never commit. They hold data from the logs that were analyzed.
+# Any folder named output, anywhere in the repo (e.g. Flow logs/output/ and its CSVs)
+output/
+# Parquet files anywhere (detector outputs, signals-vflows.parquet, input data)
+*.parquet
+# silhouettes-vflows result (best k), written next to the notebook today
+silhouette_k.json
