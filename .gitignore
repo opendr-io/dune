@@ -5,3 +5,7 @@ output/
 *.parquet
 # silhouettes-vflows result (best k), written next to the notebook today
 silhouette_k.json
+
+# New folder READMEs, kept local for now (the root and app READMEs are tracked and unaffected)
+/Cloudtrail/README.md
+/Flow logs/README.md
